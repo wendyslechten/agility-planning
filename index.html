@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planningsapp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <h2>Mensen & Honden</h2>
+      <form id="add-form">
+        <input type="text" id="person-name" placeholder="Naam persoon" required><br>
+        <input type="text" id="dog-name" placeholder="Naam hond" required><br>
+        <select id="dog-height">
+          <option value="Small">Klein</option>
+          <option value="Medium">Medium</option>
+          <option value="Inter">Inter</option>
+          <option value="Large">Groot</option>
+        </select><br>
+        <input type="number" id="dog-grade" placeholder="Graad" min="1" max="5" required><br>
+        <button type="submit">Toevoegen</button>
+      </form>
+      <div id="person-list"></div>
+    </aside>
+    <main class="schedule">
+      <h2>Planning</h2>
+      <div class="grid">
+        <div class="header"></div>
+        <div class="header">19:00 - 20:00</div>
+        <div class="header">20:00 - 21:00</div>
+        <div class="header">21:00 - 22:00</div>
+        <div class="plein">Plein 1</div>
+        <div class="slot" data-plein="1" data-time="19"></div>
+        <div class="slot" data-plein="1" data-time="20"></div>
+        <div class="slot" data-plein="1" data-time="21"></div>
+        <div class="plein">Plein 2</div>
+        <div class="slot" data-plein="2" data-time="19"></div>
+        <div class="slot" data-plein="2" data-time="20"></div>
+        <div class="slot" data-plein="2" data-time="21"></div>
+      </div>
+      <button id="auto-schedule">Automatisch Indelen</button>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

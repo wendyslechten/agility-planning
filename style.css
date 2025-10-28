@@ -1,0 +1,62 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  display: flex;
+  height: 100vh;
+}
+.container {
+  display: flex;
+  width: 100%;
+}
+.sidebar {
+  width: 25%;
+  background: #f4f4f4;
+  padding: 20px;
+  overflow-y: auto;
+}
+.schedule {
+  width: 75%;
+  padding: 20px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 150px repeat(3, 1fr);
+  grid-auto-rows: 100px;
+  gap: 10px;
+}
+.header {
+  font-weight: bold;
+  text-align: center;
+}
+.plein {
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.slot {
+  background: #e9e9e9;
+  border: 1px dashed #ccc;
+  padding: 10px;
+  min-height: 80px;
+}
+.slot.drag-over {
+  background-color: #cce5ff;
+}
+.draggable {
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 5px;
+  margin: 5px 0;
+  cursor: grab;
+}
+.edit-btn {
+  margin-left: 10px;
+  font-size: 0.8em;
+  cursor: pointer;
+  color: blue;
+}
+.scheduled {
+  background-color: #d0f0d0;
+}
